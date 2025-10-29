@@ -1,7 +1,7 @@
 # 🌊 AI-Driven Unified Data Platform for CMLRE
 
 **👩‍💻 Project by:** *Nandini Tapdiya*  
-**🏛️ Organization:** Centre for Marine Living Resources and Ecology (CMLRE), Ministry of Earth Sciences, Government of India  
+**🏛️ Institution:** Ashoka Center For Business & Computer Studies (ACBCS)
 
 ---
 
