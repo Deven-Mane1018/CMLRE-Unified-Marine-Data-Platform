@@ -22,7 +22,7 @@ The platform integrates heterogeneous data from oceanography, fisheries, and mol
 
 This project is built using a modern, robust technology stack to deliver a feature-rich and performant application.
 
-*   **Frontend Framework:** React 19
+*   **Frontend Framework:** HTML, React 19
 *   **Language:** TypeScript
 *   **Styling:** Tailwind CSS for a utility-first, responsive design.
 *   **Generative AI:** Google Gemini API (`@google/genai`) for the AI Chat Assistant and insight generation.
@@ -30,7 +30,6 @@ This project is built using a modern, robust technology stack to deliver a featu
     *   **Recharts:** For creating beautiful, interactive, and composable charts.
     *   **Custom SVG Components:** For specialized maps like the Live Expedition Tracker and Fleet Distribution Map.
 *   **Icons:** Lucide React for a clean, consistent, and extensive icon library.
-*   **Markdown Rendering:** React Markdown to properly format the AI assistant's responses.
 *   **Module Management:** ES Modules with Import Maps for efficient, browser-native module loading without a build step.
 
 ## 3. Installation and Usage
